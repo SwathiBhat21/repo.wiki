@@ -33,6 +33,10 @@ For Eg:
 4) The UDP state table must be specified as completely as possible.
    *  For unspecified cases output is taken as “x”.
 
+Eg1:
+![udpfulladdercode1](https://user-images.githubusercontent.com/126531939/236753815-8c384a15-b556-4992-af1e-3d30607a1e1b.png)
+
+
 
 
 
