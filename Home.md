@@ -34,7 +34,17 @@ For Eg:
    *  For unspecified cases output is taken as “x”.
 
 Eg1:
+
 ![udpfulladdercode1](https://user-images.githubusercontent.com/126531939/236753815-8c384a15-b556-4992-af1e-3d30607a1e1b.png)
+
+This is the declaration of a user-defined primitive of this sum and carry output. So, it looks exactly like a module in terms of declaration, but instead of the module keyword, we use a “primitive” keyword here and a “endprimitive” keyword here. So, the name of the block in this case, they will be user defined primitive. So, UDP cy is the name we have given. Cout and sum are the output and a, b, c are the inputs.
+So, inputs are declared by the keyword input, the output is declared by the keyword
+output, then the truth table is specified using the keywords “table” and “endtable” .In the truth table there will be 3 inputs, there will be 8 rows. So, all the 8 combinations are specified if the input is 000, sum will be 0; if it is 001, sum will be 1 and so on, if it is 111, sum will be 1. 
+
+Eg2:
+
+
+
 
 
 
